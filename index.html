@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Horizon Sud · Deux rives, un même élan</title>
-<meta name="description" content="Depuis Colombes, Horizon Sud agit avec les habitants d’Iferda, dans la province de Tiznit, pour des projets d’éducation, de santé, d’environnement et d’accès à l’eau.">
+<meta name="description" content="Depuis Paris, Horizon Sud agit avec les habitants d’Iferda, dans la province de Tiznit, pour des projets d’éducation, de santé, d’environnement et d’accès à l’eau.">
 <meta name="theme-color" content="#f7f4eb">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Horizon Sud · Deux rives, un même élan">
@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/vallee-hero.webp" imagesrcset="assets/img/vallee-hero-m.webp 1000w, assets/img/vallee-hero.webp 2000w" imagesizes="(max-width: 900px) 100vw, 52vw">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 <script>document.documentElement.classList.add('js');try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('hs-lang');if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Horizon Sud","url":"https://horizon-sud.vercel.app/","email":"ass.horizonsud@gmail.com","foundingDate":"2015-03-09","description":"Association de solidarité entre la France et le Maroc, engagée auprès des habitants de la vallée d’Iferda.","areaServed":["Iferda","Arbaa Sahel","Province de Tiznit"],"sameAs":["https://www.facebook.com/profile.php?id=100090921616433"]}
@@ -65,13 +65,13 @@
       <div class="hero-copy">
         <p class="hero-kicker"><span class="tfng" lang="ber-Tfng">ⴰⵣⵓⵍ</span><span data-i18n="heroKicker">Une association franco-marocaine · depuis 2015</span></p>
         <h1 class="hero-title"><span data-i18n="heroLine1">Deux rives.</span><br><em data-i18n="heroLine2">Un même élan.</em></h1>
-        <p class="hero-intro" data-i18n="heroIntro">Depuis Colombes, nous avançons avec les habitants d’Iferda pour faire grandir des projets qui comptent, au cœur du Souss.</p>
+        <p class="hero-intro" data-i18n="heroIntro">Depuis Paris, nous avançons avec les habitants d’Iferda pour faire grandir des projets qui comptent, au cœur du Souss.</p>
         <div class="hero-actions">
           <a class="btn btn-sun" href="#actions"><span data-i18n="heroCta1">Découvrir nos actions</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></a>
           <a class="text-link" href="#association"><span data-i18n="heroCta2">L’association en bref</span><span aria-hidden="true">↘</span></a>
         </div>
-        <div class="hero-route" aria-label="Colombes, France vers Iferda, Maroc">
-          <span class="route-dot"></span><span class="route-place">Colombes</span>
+        <div class="hero-route" aria-label="Paris, France vers Iferda, Maroc">
+          <span class="route-dot"></span><span class="route-place" data-i18n="routeParis">Paris</span>
           <svg viewBox="0 0 180 34" preserveAspectRatio="none" aria-hidden="true"><path d="M2 24C32 24 34 7 63 7s30 19 59 19 29-13 56-13"/></svg>
           <span class="route-dot route-dot-sun"></span><span class="route-place" data-i18n="routeIferda">Iferda · Tiznit</span>
         </div>
@@ -96,7 +96,7 @@
       </div>
       <div class="intro-copy reveal">
         <p class="lead" data-i18n="aboutLead">Horizon Sud réunit des bénévoles autour d’une idée simple : les projets durent quand ils se construisent avec les personnes qui les font vivre.</p>
-        <p data-i18n="aboutBody">Déclarée en préfecture le 9 mars 2015 et basée à Colombes, l’association agit avec les habitants d’Iferda, les associations locales, l’école et la commune. Ensemble, nous identifions les besoins et faisons avancer les priorités.</p>
+        <p data-i18n="aboutBody">Déclarée en préfecture le 9 mars 2015 et basée à Colombes, près de Paris, l’association agit avec les habitants d’Iferda, les associations locales, l’école et la commune. Ensemble, nous identifions les besoins et faisons avancer les priorités.</p>
         <a class="arrow-link" href="#agir"><span data-i18n="aboutLink">Prendre part à l’aventure</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </div>
@@ -199,8 +199,24 @@
     </div>
   </section>
 
-  <section class="partners">
-    <div class="wrap partners-row"><p class="eyebrow" data-i18n="partnersEy">À nos côtés</p><ul><li>Tifaout Iferda</li><li data-i18n="partnerSchool">École d’Iferda</li><li data-i18n="partnerCommune">Commune d’Arbaa Sahel</li><li>UNECD</li><li>Migrations &amp; Développement</li><li>FORIM</li></ul></div>
+  <section class="partners sec" id="partenaires">
+    <div class="wrap">
+      <div class="section-heading reveal"><p class="eyebrow"><span aria-hidden="true">✳</span><span data-i18n="partnersEy">À nos côtés</span></p><div class="section-heading-row"><h2 class="h2" data-i18n="partnersTitle">Rien ne se fait<br><em>sans eux.</em></h2><p data-i18n="partnersLead">Nos projets avancent grâce à celles et ceux qui connaissent la vallée et la font vivre.</p></div></div>
+      <article class="tifaout reveal">
+        <div class="tifaout-copy">
+          <span class="feature-badge" data-i18n="tifBadge">Notre partenaire à Iferda</span>
+          <h3 data-i18n="tifName">Tifaout Iferda</h3>
+          <p data-i18n="tifText">Cette association marocaine agit avec nous, sur place, pour les projets de la vallée.</p>
+          <ul>
+            <li><b data-i18n="tif1">L’eau</b><span data-i18n="tif1t">Elle a demandé l’étude du réseau prévu pour dix douars.</span></li>
+            <li><b data-i18n="tif2">Les déchets</b><span data-i18n="tif2t">Elle a porté avec nous le projet du camion-benne et du tri.</span></li>
+            <li><b data-i18n="tif3">La santé</b><span data-i18n="tif3t">Elle a participé à la mission de prévention dentaire de 2025.</span></li>
+          </ul>
+        </div>
+      </article>
+      <h3 class="others-title reveal" data-i18n="partnersOthers">Ils avancent aussi avec nous</h3>
+      <ul class="partner-list reveal"><li data-i18n="partnerCommune">Commune d’Arbaa Sahel</li><li data-i18n="partnerSchool">École d’Iferda</li><li>FORIM</li><li>UNECD</li><li>Migrations &amp; Développement</li></ul>
+    </div>
   </section>
 
   <section class="join sec" id="agir">
@@ -242,7 +258,7 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="js/i18n.js?v=6"></script>
-<script src="js/main.js?v=6"></script>
+<script src="js/i18n.js?v=7"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>
