@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Horizon Sud · Deux rives, un même élan</title>
+<meta name="description" content="Depuis Colombes, Horizon Sud agit avec les habitants d’Iferda, dans la province de Tiznit, pour des projets d’éducation, de santé, d’environnement et d’accès à l’eau.">
+<meta name="theme-color" content="#f7f4eb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Horizon Sud · Deux rives, un même élan">
+<meta property="og:description" content="Une association engagée aux côtés des habitants de la vallée d’Iferda, au sud du Maroc.">
+<meta property="og:image" content="https://horizon-sud.vercel.app/assets/img/og.jpg">
+<meta property="og:url" content="https://horizon-sud.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://horizon-sud.vercel.app/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/vallee-hero.webp" imagesrcset="assets/img/vallee-hero-m.webp 1000w, assets/img/vallee-hero.webp 2000w" imagesizes="(max-width: 900px) 100vw, 52vw">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('hs-lang');if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Horizon Sud","url":"https://horizon-sud.vercel.app/","email":"ass.horizonsud@gmail.com","foundingDate":"2015-03-09","description":"Association de solidarité entre la France et le Maroc, engagée auprès des habitants de la vallée d’Iferda.","areaServed":["Iferda","Arbaa Sahel","Province de Tiznit"],"sameAs":["https://www.facebook.com/profile.php?id=100090921616433"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu" data-i18n="skip">Aller au contenu</a>
+
+<svg class="symbols" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 120 84"><g fill="#F6C90E"><path d="M-4.5-33 0-56 4.5-33Z" transform="translate(58 66) rotate(-72)"/><path d="M-4.5-33 0-58 4.5-33Z" transform="translate(58 66) rotate(-46)"/><path d="M-4.5-33 0-60 4.5-33Z" transform="translate(58 66) rotate(-20)"/><path d="M-4.5-33 0-60 4.5-33Z" transform="translate(58 66) rotate(6)"/><path d="M-4.5-33 0-58 4.5-33Z" transform="translate(58 66) rotate(32)"/><path d="M-4.5-33 0-54 4.5-33Z" transform="translate(58 66) rotate(58)"/></g><path d="M24 70A34 34 0 0 1 86 47" fill="none" stroke="#F6C90E" stroke-width="7" stroke-linecap="round"/><path d="M40 66C62 44 86 48 118 60 92 56 68 56 40 66Z" fill="#1E6FB8"/><path d="M28 80C56 58 88 62 120 70 92 69 62 68 28 80Z" fill="#14508C"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Horizon Sud, accueil">
+    <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span>Horizon <b>Sud</b></span>
+  </a>
+  <nav class="nav-links" aria-label="Navigation principale">
+    <a href="#association" data-i18n="navAbout">L’association</a>
+    <a href="#actions" data-i18n="navActions">Nos actions</a>
+    <a href="#eau" data-i18n="navWater">L’eau</a>
+    <a href="#repere" data-i18n="navStory">Notre histoire</a>
+  </nav>
+  <div class="nav-end">
+    <button class="lang" id="langBtn" type="button" lang="ar" aria-label="العربية">العربية</button>
+    <a class="btn btn-ink nav-cta" href="#agir" data-i18n="navCta">Nous soutenir</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu" data-i18n-al="menuOpen"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <a href="#association" data-i18n="navAbout">L’association</a>
+  <a href="#actions" data-i18n="navActions">Nos actions</a>
+  <a href="#eau" data-i18n="navWater">L’eau</a>
+  <a href="#repere" data-i18n="navStory">Notre histoire</a>
+  <a href="#agir" data-i18n="navCta">Nous soutenir</a>
+</div>
+
+<main id="contenu">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="tfng" lang="ber-Tfng">ⴰⵣⵓⵍ</span><span data-i18n="heroKicker">Une association franco-marocaine · depuis 2015</span></p>
+        <h1 class="hero-title"><span data-i18n="heroLine1">Deux rives.</span><br><em data-i18n="heroLine2">Un même élan.</em></h1>
+        <p class="hero-intro" data-i18n="heroIntro">Depuis Colombes, nous avançons avec les habitants d’Iferda pour faire grandir des projets qui comptent, au cœur du Souss.</p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="#actions"><span data-i18n="heroCta1">Découvrir nos actions</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="#association"><span data-i18n="heroCta2">L’association en bref</span><span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-route" aria-label="Colombes, France vers Iferda, Maroc">
+          <span class="route-dot"></span><span class="route-place">Colombes</span>
+          <svg viewBox="0 0 180 34" preserveAspectRatio="none" aria-hidden="true"><path d="M2 24C32 24 34 7 63 7s30 19 59 19 29-13 56-13"/></svg>
+          <span class="route-dot route-dot-sun"></span><span class="route-place" data-i18n="routeIferda">Iferda · Tiznit</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-frame">
+          <img src="assets/img/vallee-hero.webp" srcset="assets/img/vallee-hero-m.webp 1000w, assets/img/vallee-hero.webp 2000w" sizes="(max-width: 900px) 100vw, 52vw" width="2000" height="1500" alt="Vue ouverte sur la vallée d'Iferda et les douars du sud marocain." data-i18n-alt="heroAlt" fetchpriority="high">
+          <div class="photo-caption"><span class="caption-mark">✳</span><span data-i18n="heroCaption">La vallée d’Iferda, province de Tiznit</span></div>
+        </div>
+        <div class="hero-seal" aria-hidden="true"><span>ⴰⵣⵓⵍ</span><small>MAROC · 29° N</small></div>
+        <div class="hero-stamp"><strong>10</strong><span data-i18n="heroStamp">douars au cœur<br>de notre action</span></div>
+      </div>
+    </div>
+    <div class="hero-bottom"><span data-i18n="heroBottom">Une histoire de liens, de projets et de présence.</span><a href="#association" aria-label="Défiler vers la suite">↓</a></div>
+  </section>
+
+  <section class="intro sec" id="association">
+    <div class="wrap intro-grid">
+      <div class="intro-heading reveal">
+        <p class="eyebrow"><span>01</span><span data-i18n="aboutEy">L’association</span></p>
+        <h2 class="h2" data-i18n="aboutTitle">Faire le lien.<br><em>Construire ensemble.</em></h2>
+      </div>
+      <div class="intro-copy reveal">
+        <p class="lead" data-i18n="aboutLead">Horizon Sud réunit des bénévoles autour d’une idée simple : les projets durent quand ils se construisent avec les personnes qui les font vivre.</p>
+        <p data-i18n="aboutBody">Déclarée en préfecture le 9 mars 2015 et basée à Colombes, l’association agit avec les habitants d’Iferda, les associations locales, l’école et la commune. Ensemble, nous identifions les besoins et faisons avancer les priorités.</p>
+        <a class="arrow-link" href="#agir"><span data-i18n="aboutLink">Prendre part à l’aventure</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="wrap pillars" aria-label="Domaines d’action">
+      <article class="pillar reveal"><span class="pillar-no">01</span><span class="pillar-icon">✳</span><h3 data-i18n="pillar1">Éducation</h3><p data-i18n="pillar1d">Des lieux d’apprentissage dignes et accueillants.</p></article>
+      <article class="pillar reveal"><span class="pillar-no">02</span><span class="pillar-icon">＋</span><h3 data-i18n="pillar2">Santé</h3><p data-i18n="pillar2d">La prévention et l’accès aux soins de proximité.</p></article>
+      <article class="pillar reveal"><span class="pillar-no">03</span><span class="pillar-icon">≈</span><h3 data-i18n="pillar3">Environnement</h3><p data-i18n="pillar3d">Des gestes et des projets pensés pour durer.</p></article>
+      <article class="pillar reveal"><span class="pillar-no">04</span><span class="pillar-icon">↗</span><h3 data-i18n="pillar4">Vie locale</h3><p data-i18n="pillar4d">Des initiatives qui renforcent les liens et les savoir-faire.</p></article>
+    </div>
+  </section>
+
+  <section class="actions sec" id="actions">
+    <div class="wrap">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>02</span><span data-i18n="actionsEy">Sur le terrain</span></p>
+        <div class="section-heading-row"><h2 class="h2" data-i18n="actionsTitle">Des projets concrets.<br><em>Des avancées partagées.</em></h2><p data-i18n="actionsLead">Chaque action prend forme avec les associations et les habitants de la vallée. Voici quelques étapes du chemin parcouru.</p></div>
+      </div>
+
+      <div class="actions-grid">
+        <article class="action-card action-health reveal">
+          <img src="assets/img/dispensaire.webp" loading="lazy" width="1400" height="1055" alt="L'équipe d'une mission devant le dispensaire rural d'Iferda." data-i18n-alt="healthAlt">
+          <div class="action-overlay"><span class="tag">01 · <span data-i18n="healthTag">Santé</span></span><h3 data-i18n="healthTitle">Un dispensaire au cœur de la vallée</h3><p data-i18n="healthText">Un lieu de soins construit sur un terrain offert par un habitant, avec logement de fonction et mur d’enceinte.</p></div>
+          <span class="card-index">01</span>
+        </article>
+        <article class="action-card action-school reveal">
+          <img src="assets/img/mission-dentaire.webp" loading="lazy" width="1300" height="975" alt="Étudiants en chirurgie dentaire et habitants d'Iferda lors d'une action de prévention." data-i18n-alt="schoolAlt">
+          <div class="action-overlay"><span class="tag">02 · <span data-i18n="schoolTag">Éducation & santé</span></span><h3 data-i18n="schoolTitle">Apprendre, prévenir, transmettre</h3><p data-i18n="schoolText">En 2025, une mission menée avec l’UNECD et Tifaout Iferda a proposé des ateliers de sensibilisation à la santé bucco-dentaire.</p></div>
+          <span class="card-index">02</span>
+        </article>
+        <article class="action-card action-environment reveal">
+          <img src="assets/img/douars-ciel.webp" loading="lazy" width="1000" height="747" alt="Un douar de la vallée d'Iferda sur une colline." data-i18n-alt="environmentAlt">
+          <div class="action-overlay"><span class="tag">03 · <span data-i18n="environmentTag">Environnement</span></span><h3 data-i18n="environmentTitle">Agir pour une vallée plus propre</h3><p data-i18n="environmentText">En 2017, Horizon Sud a porté avec le FORIM un projet de gestion des déchets et d’introduction du tri sélectif à Iferda.</p><a class="source-link" href="https://bdd.pseau.org/outils/actions/action_resultat.php?ac%5B%5D=4927&amp;tout=1" target="_blank" rel="noopener" data-i18n="environmentLink">Voir la fiche du projet ↗</a></div>
+          <span class="card-index">03</span>
+        </article>
+        <div class="action-note reveal"><span class="note-sun">✳</span><p data-i18n="actionNote">Les réalisations d’hier ouvrent la voie aux projets de demain.</p><span class="note-year">2015—25</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="water sec" id="eau">
+    <div class="wrap">
+      <div class="section-heading water-heading reveal">
+        <p class="eyebrow eyebrow-light"><span>03</span><span data-i18n="waterEy">L’accès à l’eau</span></p>
+        <div class="section-heading-row"><h2 class="h2" data-i18n="waterTitle">L’eau, au plus près<br><em>de chaque douar.</em></h2><p data-i18n="waterLead">Une étude technique trace les prochaines étapes d’un réseau qui desservirait dix douars et anticiperait les besoins de 2040.</p></div>
+      </div>
+      <div class="water-layout">
+        <div class="map-card reveal">
+          <div class="map-card-head"><span class="map-kicker" data-i18n="mapEy">La vallée, point par point</span><span class="map-north" aria-hidden="true">N ↑</span></div>
+          <svg id="netMap" viewBox="0 0 560 620" role="img" aria-label="Carte des dix douars et du réseau d'eau prévu" data-i18n-al="mapAl"></svg>
+          <div class="map-legend"><span><i></i><span data-i18n="mapLegend">Douars concernés</span></span><small data-i18n="mapNote">Positions issues de l’étude · tracé simplifié</small></div>
+        </div>
+        <div class="water-data reveal">
+          <div class="year-switch" role="group" aria-label="Choisir l'année de population" data-i18n-al="yearAl">
+            <button type="button" class="seg is-on" data-year="2021" aria-pressed="true">2021</button>
+            <button type="button" class="seg" data-year="2040" aria-pressed="false">2040</button>
+          </div>
+          <p class="population"><strong id="wTotal">1 672</strong><span data-i18n="people">habitants estimés</span></p>
+          <ul class="douars" id="douars" aria-label="Population par douar"></ul>
+        </div>
+      </div>
+      <dl class="water-stats">
+        <div class="reveal"><dt data-i18n="stat1">de conduites prévues</dt><dd><b>≈ 20</b><span>km</span></dd></div>
+        <div class="reveal"><dt data-i18n="stat2">de stockage</dt><dd><b>120</b><span>m³</span></dd></div>
+        <div class="reveal"><dt data-i18n="stat3">de besoin journalier en 2040</dt><dd><b>≈ 120</b><span>m³</span></dd></div>
+        <div class="reveal"><dt data-i18n="stat4">d’investissement estimé TTC</dt><dd><b>6,14</b><span>M DH</span></dd></div>
+      </dl>
+      <p class="water-source" data-i18n="waterSource">Source : avant-projet détaillé du bureau d’études ALT ETUDES, réalisé à la demande de Tifaout Iferda. Population selon le recensement transmis par l’association.</p>
+    </div>
+  </section>
+
+  <section class="story sec" id="repere">
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span>04</span><span data-i18n="storyEy">Une histoire en mouvement</span></p>
+          <h2 class="h2" data-i18n="storyTitle">Le lien se cultive<br><em>dans le temps.</em></h2>
+          <p class="story-intro" data-i18n="storyLead">Des premières rencontres aux projets de terrain, Horizon Sud avance au rythme des personnes qui s’engagent.</p>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><time>2015</time><div><h3 data-i18n="time1Title">L’association voit le jour</h3><p data-i18n="time1Text">Assemblée constitutive à Argenteuil, puis déclaration en préfecture le 9 mars.</p></div></li>
+          <li class="reveal"><time>2017</time><div><h3 data-i18n="time2Title">Un projet pour les déchets</h3><p data-i18n="time2Text">Gestion des déchets et introduction du tri sélectif dans la vallée d’Iferda.</p></div></li>
+          <li class="reveal"><time>2023—24</time><div><h3 data-i18n="time3Title">Inmouda reprend vie</h3><p data-i18n="time3Text">La rencontre annuelle célèbre les diplômés de la région et les personnes qui font vivre la vallée.</p></div></li>
+          <li class="reveal"><time>2025</time><div><h3 data-i18n="time4Title">Santé et nouveaux projets</h3><p data-i18n="time4Text">Mission de prévention dentaire en juillet, puis bilan et préparation des prochaines actions en septembre.</p></div></li>
+        </ol>
+      </div>
+      <figure class="story-photo reveal">
+        <img src="assets/img/reunion-2025.webp" loading="lazy" width="1400" height="695" alt="Réunion de l'association et de ses partenaires en septembre 2025." data-i18n-alt="storyAlt">
+        <figcaption><span class="fig-mark">↗</span><span data-i18n="storyCaption">Réunion de bilan à Arbaa Sahel · septembre 2025</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="partners">
+    <div class="wrap partners-row"><p class="eyebrow" data-i18n="partnersEy">À nos côtés</p><ul><li>Tifaout Iferda</li><li data-i18n="partnerSchool">École d’Iferda</li><li data-i18n="partnerCommune">Commune d’Arbaa Sahel</li><li>UNECD</li><li>Migrations &amp; Développement</li><li>FORIM</li></ul></div>
+  </section>
+
+  <section class="join sec" id="agir">
+    <div class="join-shape" aria-hidden="true">ⵣ</div>
+    <div class="wrap join-grid">
+      <div class="join-copy reveal">
+        <p class="eyebrow eyebrow-ink"><span>05</span><span data-i18n="joinEy">On avance ensemble</span></p>
+        <h2 class="h2" data-i18n="joinTitle">Votre place<br><em>est ici.</em></h2>
+        <p class="lead" data-i18n="joinLead">Un peu de temps, une compétence, une adhésion ou un don : chaque geste aide les projets d’Iferda à grandir.</p>
+        <div class="join-contact"><a class="btn btn-ink" href="mailto:ass.horizonsud@gmail.com"><svg class="ic" aria-hidden="true"><use href="#mail"/></svg><span data-i18n="joinCta">Écrire à l’association</span></a><a class="social-link" href="https://www.facebook.com/profile.php?id=100090921616433" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#facebook"/></svg><span data-i18n="facebookCta">Suivre nos actions</span><span aria-hidden="true">↗</span></a></div>
+      </div>
+      <form class="join-form reveal" id="joinForm" novalidate>
+        <div class="form-top"><span class="form-number">01—03</span><p data-i18n="formIntro">Dites-nous comment vous souhaitez participer.</p></div>
+        <div class="tabs" role="tablist" aria-label="Votre démarche" data-i18n-al="tabsAl">
+          <span class="tab-pill" id="tabPill" aria-hidden="true"></span>
+          <button type="button" role="tab" class="tab is-on" aria-selected="true" data-k="join" data-i18n="tabJoin">Adhérer</button>
+          <button type="button" role="tab" class="tab" aria-selected="false" data-k="give" data-i18n="tabGive">Faire un don</button>
+          <button type="button" role="tab" class="tab" aria-selected="false" data-k="help" data-i18n="tabHelp">Aider</button>
+        </div>
+        <p class="tab-desc" id="tabDesc" aria-live="polite"></p>
+        <label class="field"><span data-i18n="formName">Votre nom</span><input id="fName" name="name" autocomplete="name" required></label>
+        <label class="field"><span data-i18n="formMessage">Un mot pour nous</span><textarea id="fMsg" name="msg" rows="3"></textarea></label>
+        <p class="f-err" id="fErr" role="alert" hidden data-i18n="formError">Ajoutez votre nom pour que nous puissions vous répondre.</p>
+        <button class="btn btn-ink btn-full" type="submit"><span data-i18n="formSend">Préparer mon message</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p class="f-hint" data-i18n="formHint">Votre messagerie s’ouvre avec un message prêt à envoyer. Rien n’est transmis sans votre accord.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-main">
+    <a class="brand foot-brand" href="#top"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span>Horizon <b>Sud</b></span></a>
+    <p class="foot-motto" data-i18n="footerMotto">D’un côté et de l’autre de la Méditerranée, le lien continue.</p>
+    <div class="foot-details"><span data-i18n="footerLegal">Association à but non lucratif · Colombes, France</span><span>RNA · W951001831</span></div>
+    <nav class="foot-links" aria-label="Liens utiles"><a href="mailto:ass.horizonsud@gmail.com">ass.horizonsud@gmail.com</a><a href="https://www.facebook.com/profile.php?id=100090921616433" target="_blank" rel="noopener">Facebook ↗</a><a href="mentions.html" data-i18n="legal">Mentions légales</a></nav>
+  </div>
+  <div class="foot-bottom"><div class="wrap"><span>© Horizon Sud</span><span class="tfng" lang="ber-Tfng">ⵜⴰⵏⵎⵎⵉⵔⵜ</span><span data-i18n="footerThanks">Merci à celles et ceux qui font vivre ce projet.</span></div></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
