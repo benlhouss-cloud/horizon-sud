@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/vallee-hero.webp" imagesrcset="assets/img/vallee-hero-m.webp 1000w, assets/img/vallee-hero.webp 2000w" imagesizes="(max-width: 900px) 100vw, 52vw">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 <script>document.documentElement.classList.add('js');try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('hs-lang');if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Horizon Sud","url":"https://horizon-sud.vercel.app/","email":"ass.horizonsud@gmail.com","foundingDate":"2015-03-09","description":"Association de solidarité entre la France et le Maroc, engagée auprès des habitants de la vallée d’Iferda.","areaServed":["Iferda","Arbaa Sahel","Province de Tiznit"],"sameAs":["https://www.facebook.com/profile.php?id=100090921616433"]}
@@ -114,6 +114,18 @@
         <p class="eyebrow"><span>02</span><span data-i18n="actionsEy">Sur le terrain</span></p>
         <div class="section-heading-row"><h2 class="h2" data-i18n="actionsTitle">Des projets concrets.<br><em>Des avancées partagées.</em></h2><p data-i18n="actionsLead">Chaque action prend forme avec les associations et les habitants de la vallée. Voici quelques étapes du chemin parcouru.</p></div>
       </div>
+
+      <article class="feature reveal">
+        <div class="feature-photo"><img src="assets/img/camion-benne.webp" loading="lazy" width="1280" height="960" alt="Le camion-benne de la commune d’Arbaa Sahel sur une route de village." data-i18n-alt="wasteTruckAlt"></div>
+        <div class="feature-copy">
+          <span class="feature-badge"><span aria-hidden="true">✳</span><span data-i18n="featBadge">Notre projet principal</span></span>
+          <h3 data-i18n="featTitle">La collecte des déchets, de la charrette au camion</h3>
+          <p data-i18n="featText">Des moyens réunis entre la France et le Maroc, un camion-benne et des habitants sensibilisés au tri : l’histoire d’un projet mené à plusieurs dans la vallée d’Iferda.</p>
+          <ol class="feature-steps"><li><b>2017</b><span data-i18n="featS1">Subvention</span></li><li><b>2018</b><span data-i18n="featS2">Sensibilisation</span></li><li><b>2019</b><span data-i18n="featS3">Camion-benne</span></li></ol>
+          <a class="btn btn-sun feature-link" href="dechets.html"><span data-i18n="featCta">Découvrir le projet</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <h3 class="others-title reveal" data-i18n="othersTitle">Nos autres projets</h3>
 
       <div class="actions-grid">
         <article class="action-card action-health reveal">
@@ -232,7 +244,7 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="js/i18n.js"></script>
-<script src="js/main.js"></script>
+<script src="js/i18n.js?v=2"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

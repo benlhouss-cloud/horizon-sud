@@ -5,7 +5,9 @@
   const AR = window.HS_AR;
   const UI = window.HS_UI;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const PAGE = (window.HS_PAGES || {})[root.dataset.page] || UI;
   let lang = root.lang === 'ar' ? 'ar' : 'fr';
+  try { if (new URLSearchParams(location.search).has('lang')) localStorage.setItem('hs-lang', lang); } catch (_) {}
 
   // Coordinates and population come from the water network study. The map positions
   // of Agadir Ikchrane and Tagadirt are intentionally exchanged for this visual.
@@ -93,8 +95,8 @@
   function applyLanguage(save = false) {
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    document.title = UI[lang].title;
-    $('meta[name="description"]').content = UI[lang].description;
+    document.title = PAGE[lang].title;
+    $('meta[name="description"]').content = PAGE[lang].description;
     $$('[data-i18n]').forEach(el => {
       if (el.dataset.fr === undefined) el.dataset.fr = el.innerHTML;
       const translation = AR[el.dataset.i18n];
@@ -183,6 +185,7 @@
   const description = $('#tabDesc');
   let tabKey = 'join';
   function syncFormTab(animate = true) {
+    if (!pill) return;
     const index = tabs.findIndex(tab => tab.dataset.k === tabKey);
     const direction = root.dir === 'rtl' ? -1 : 1;
     pill.style.transform = `translateX(${direction * index * 100}%)`;
@@ -207,7 +210,7 @@
     tabKey = tab.dataset.k;
     syncFormTab(true);
   }));
-  $('#joinForm').addEventListener('submit', event => {
+  $('#joinForm')?.addEventListener('submit', event => {
     event.preventDefault();
     const name = $('#fName').value.trim();
     const message = $('#fMsg').value.trim();
