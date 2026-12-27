@@ -43,8 +43,8 @@
       const p = positions[d.id];
       const radius = 6 + Math.sqrt(d.p21) * .55;
       const label = lang === 'ar' ? d.ar : d.fr;
-      const anchor = ['bougsaa', 'bouzrou', 'agadir', 'tagadirt', 'idmohamed'].includes(d.id) ? 'middle' : 'start';
-      const labelX = p.x + d.dx + (anchor === 'start' ? radius - 4 : 0);
+      const anchor = ['bougsaa', 'bouzrou', 'agadir', 'tagadirt', 'idmohamed'].includes(d.id) ? 'middle' : (lang === 'ar' ? 'end' : 'start');
+      const labelX = p.x + d.dx + (anchor !== 'middle' ? radius - 4 : 0);
       const labelY = p.y + d.dy + (d.dy > 0 && anchor === 'middle' ? radius - 4 : 0) + (d.dy < 0 ? -radius + 4 : 0);
       return `<g class="node${d.id === selected ? ' is-on' : ''}" data-id="${d.id}" tabindex="0" role="button" aria-label="${label}" aria-pressed="${d.id === selected}"><circle class="halo" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${(radius + 9).toFixed(1)}"/><circle class="dot" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${radius.toFixed(1)}"/><text x="${labelX.toFixed(1)}" y="${labelY.toFixed(1)}" text-anchor="${anchor}" direction="${lang === 'ar' ? 'rtl' : 'ltr'}">${label}</text></g>`;
     }).join('');

@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/vallee-hero.webp" imagesrcset="assets/img/vallee-hero-m.webp 1000w, assets/img/vallee-hero.webp 2000w" imagesizes="(max-width: 900px) 100vw, 52vw">
-<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=9">
 <script>document.documentElement.classList.add('js');try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('hs-lang');if(l==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl'}}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Horizon Sud","url":"https://horizon-sud.vercel.app/","email":"ass.horizonsud@gmail.com","foundingDate":"2015-03-09","description":"Association de solidarité entre la France et le Maroc, engagée auprès des habitants de la vallée d’Iferda.","areaServed":["Iferda","Arbaa Sahel","Province de Tiznit"],"sameAs":["https://www.facebook.com/profile.php?id=100090921616433"]}
@@ -150,7 +150,8 @@
     <div class="wrap">
       <div class="section-heading water-heading reveal">
         <p class="eyebrow eyebrow-light"><span>03</span><span data-i18n="waterEy">L’accès à l’eau</span></p>
-        <div class="section-heading-row"><h2 class="h2" data-i18n="waterTitle">L’eau, au plus près<br><em>de chaque douar.</em></h2><p data-i18n="waterLead">Une étude technique trace les prochaines étapes d’un réseau qui desservirait dix douars et anticiperait les besoins de 2040.</p></div>
+        <p class="feature-badge water-badge"><span aria-hidden="true">✳</span><span data-i18n="waterBadge">Projet en cours</span></p>
+        <div class="section-heading-row"><h2 class="h2"><a class="title-link" href="eau.html" data-i18n="waterTitle">L’eau potable<br><em>dans chaque foyer.</em></a></h2><div class="water-lead"><p data-i18n="waterLead">Amener l’eau potable jusque dans les maisons de dix douars : c’est le projet que nous menons en ce moment avec Tifaout Iferda.</p><a class="btn btn-sun" href="eau.html"><span data-i18n="featCta">Découvrir le projet</span><svg class="ic flip" aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
       </div>
       <div class="water-layout">
         <div class="map-card reveal">
@@ -168,12 +169,12 @@
         </div>
       </div>
       <dl class="water-stats">
-        <div class="reveal"><dt data-i18n="stat1">de conduites prévues</dt><dd><b>≈ 20</b><span>km</span></dd></div>
-        <div class="reveal"><dt data-i18n="stat2">de stockage</dt><dd><b>120</b><span>m³</span></dd></div>
-        <div class="reveal"><dt data-i18n="stat3">de besoin journalier en 2040</dt><dd><b>≈ 120</b><span>m³</span></dd></div>
-        <div class="reveal"><dt data-i18n="stat4">d’investissement estimé TTC</dt><dd><b>6,14</b><span>M DH</span></dd></div>
+        <div class="reveal"><dt data-i18n="stat1">maisons à raccorder</dt><dd dir="ltr"><b>410</b></dd></div>
+        <div class="reveal"><dt data-i18n="stat2">de conduites à poser</dt><dd dir="ltr"><b>≈ 20</b><span>km</span></dd></div>
+        <div class="reveal"><dt data-i18n="stat3">pour le futur réservoir</dt><dd dir="ltr"><b>120</b><span>m³</span></dd></div>
+        <div class="reveal"><dt data-i18n="stat4">de budget prévisionnel, sur 12 mois</dt><dd dir="ltr"><b>≈ 629 000</b><span>€</span></dd></div>
       </dl>
-      <p class="water-source" data-i18n="waterSource">Source : avant-projet détaillé du bureau d’études ALT ETUDES, réalisé à la demande de Tifaout Iferda. Population selon le recensement transmis par l’association.</p>
+      <p class="water-source" data-i18n="waterSource">Source : avant-projet détaillé du bureau d’études ALT ETUDES, réalisé à la demande de Tifaout Iferda. Population selon le recensement transmis par l’association. Coût : budget prévisionnel du projet.</p>
     </div>
   </section>
 
@@ -259,7 +260,7 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="js/i18n.js?v=8"></script>
-<script src="js/main.js?v=8"></script>
+<script src="js/i18n.js?v=9"></script>
+<script src="js/main.js?v=9"></script>
 </body>
 </html>
